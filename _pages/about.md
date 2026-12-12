@@ -15,7 +15,7 @@ profile:
   image: prof_pic.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
-    <p>Find the right problem to solve and be accountable for it</p>
+    <p><strong>What I do</strong><br>Find the right problem to solve and be accountable for it</p>
 
 news: true # includes a list of news items
 featured_work: true # includes a recruiter-friendly summary of featured papers
@@ -28,12 +28,10 @@ social: true # includes social icons at the bottom of the page
 
 <strong>Open to work and consultancy opportunities</strong> in machine learning, computer vision research, and applied scientist roles.
 
-I’m an *AI Researcher and Software Consultant* with a Ph.D. and several years of experience across industry and academia. My research spans computer vision, multimodal learning, and generative AI. During my Ph.D., I developed personalized models that adapt to how individuals express pain, stress, and ambivalence.
+I’m an *AI Researcher and Software Consultant* with a Ph.D. and several years of experience across industry and academia. My research spans computer vision, multimodal learning, and generative AI. During my Ph.D., I developed personalized models that adapt to how individuals express pain, stress, and ambivalence. 🏆 FRQNT Scholar
 {: style="text-align: justify;"}
 
 ### Where do I fit in?
 
 AI can do almost anything we imagine, sometimes even more. But the real question is, *does it make sense for your product and your users?* Someone still needs to be in the driver’s seat, anticipating trends, understanding where models fall short, and taking responsibility for the outcomes. That’s where I come in. I combine research expertise with hands-on industry experience to determine *what’s possible, what’s practical, and what’s worth building.*
 {: style="text-align: justify;"}
-
-🏆 FRQNT Scholar
