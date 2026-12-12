@@ -28,8 +28,6 @@ social: true # includes social icons at the bottom of the page
 
 <strong>Open to work and consultancy opportunities</strong> in machine learning, computer vision research, and applied scientist roles.
 
-I am a <em>developer, consultant, and machine learning researcher</em> based in Montreal, Canada, with several years of experience across industry and research. My work focuses on real-time, robust computer vision systems that combine deep learning, domain adaptation, multimodal learning, VLMs, and LLMs to extract, localize, and recognize patterns in visual data.
-
-🎓 I completed my Ph.D. at École de technologie supérieure (ÉTS) in Montreal, where I conducted my research in the <a href='https://www.etsmtl.ca/laboratoires/livia/equipe'>LIVIA laboratory</a>. I worked on <em>Adaptation of Deep Learning Models for Video-Based Expression Recognition</em> under the supervision of <a href='https://www.etsmtl.ca/etudier-a-lets/corps-enseignant/egranger'>Prof. Eric Granger</a> and <a href='https://www.etsmtl.ca/etudier-a-lets/corps-enseignant/mpedersoli'>Prof. Marco Pedersoli</a>.
+I’m an <em>AI Researcher and Software Consultant</em> with a Ph.D. from ÉTS Montréal and several years of experience in industry and academia. My research spans computer vision, multimodal learning, and generative AI. During my Ph.D., I developed models that adapt to how individuals express pain, stress, and ambivalence. My current work focuses on neural rendering and real-time portrait animation on mobile devices.
 
 🏆 FRQNT Scholar
