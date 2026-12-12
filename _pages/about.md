@@ -15,7 +15,7 @@ profile:
   image: prof_pic.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
-    <p>Ph.D. | AI Researcher</p>
+    <p>Find the right problem to solve and be accountable for it</p>
 
 news: true # includes a list of news items
 featured_work: true # includes a recruiter-friendly summary of featured papers
