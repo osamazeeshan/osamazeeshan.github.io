@@ -28,7 +28,7 @@ social: true # includes social icons at the bottom of the page
 
 <strong>Open to work and consultancy opportunities</strong> in machine learning, computer vision research, and applied scientist roles.
 
-I’m an *AI Researcher and Software Consultant* with a Ph.D. and several years of experience across industry and academia. My research spans computer vision, multimodal learning, and generative AI. During my Ph.D., I developed personalized models that adapt to how individuals express pain, stress, and ambivalence. 🏆 FRQNT Scholar
+I’m an *AI Researcher and Software Consultant* with a Ph.D. and several years of experience across industry and academia. My research spans computer vision, multimodal learning, and generative AI. During my Ph.D., I developed personalized models that adapt to how individuals express pain, stress, and ambivalence. [🏆 FRQNT Scholar](https://frqnet.frq.gouv.qc.ca/offres/detailOffre/372394?methode=consulter&demId=372394)
 {: style="text-align: justify;"}
 
 ### Where do I fit in?
