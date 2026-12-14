@@ -78,6 +78,7 @@ jobs:
           pip3 install --upgrade jupyter
           export JEKYLL_ENV=production
           bundle exec jekyll build --lsi
+          cp _site/assets/img/prof_pic.jpg _site/prof_pic.jpg
       - name: Purge unused CSS 🧹
         run: |
           npm install -g purgecss
